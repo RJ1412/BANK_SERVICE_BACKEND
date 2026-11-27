@@ -9,8 +9,8 @@ const {
   verifyPassword,
   generateSessionToken,
 } = require("./auth");
-const { generateDhKeyPair } = require("../shared/crypto/diffieHellman");
-const { generateElGamalKeyPair } = require("../shared/crypto/elgamal");
+const { generateDhKeyPair } = require("./crypto/diffieHellman");
+const { generateElGamalKeyPair } = require("./crypto/elgamal");
 
 const DEFAULT_DATA_FILE = path.join(__dirname, "data", "bank_store.json");
 
