@@ -1,0 +1,23 @@
+{
+  "name": "real-time-e2e-encrypted-chat-app",
+  "version": "1.0.0",
+  "description": "chat app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server",
+    "branch": "node branchService",
+    "dev": "nodemon server"
+  },
+  "author": "Sujit",
+  "dependencies": {
+    "colors": "^1.4.0",
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "socket.io": "^4.0.0",
+    "socket.io-client": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  }
+}

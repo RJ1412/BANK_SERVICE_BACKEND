@@ -1,0 +1,288 @@
+{
+  "users": {
+    "branch_a_officer": {
+      "userId": "branch_a_officer",
+      "passwordHash": "3f0b195999449dafe82c3bfa165a4708:4d747d43e45cc1b739c3343ef09b7406787f49b36edcb63bef01b7254855e7c72f6c45e021e7f6e49e925fa1a4ed40287306721fc7a7be05ea4e68f5950d3dcc",
+      "branchId": "BRANCH_A",
+      "role": "officer",
+      "elgamalPublicKey": {
+        "p": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f",
+        "g": "2",
+        "y": "95c1db6e16cf179f56670fca8ff4c7ce1a85b9bea2c8d165cae2a3eda14e8f5b"
+      },
+      "failedAttempts": 0,
+      "lockedUntil": 0,
+      "createdAt": 1795781658841,
+      "dhPublicKey": "c0a0bc2bd2dd99269daa61204cdb68cc5be62114e64a7920b36548bee41b089b",
+      "dhPrivateKey": "d06a1347014200c0e3c8c0b906fb4a06f965f674b97232d722501239",
+      "elgamalPrivateKey": {
+        "p": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f",
+        "g": "2",
+        "x": "a75211dfe833b10be16b25943cebcbadb21dc4d610661d930c2cb0b9"
+      }
+    },
+    "branch_b_manager": {
+      "userId": "branch_b_manager",
+      "passwordHash": "95bd53ef83179f6a011d23a7f93d8544:fa9a1663f51a37da27843df12566b6e5dce2bd59b4690e13a9227651f04f481ac409b797a89a682026c8de4da03c2680779c5618170f4476c857305ec4c19a52",
+      "branchId": "BRANCH_B",
+      "role": "manager",
+      "elgamalPublicKey": {
+        "p": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f",
+        "g": "2",
+        "y": "d1970248a864a55bb003f672c5d8eab55659d67944d211642b46211bf24fa971"
+      },
+      "failedAttempts": 0,
+      "lockedUntil": 0,
+      "createdAt": 1795781658903,
+      "dhPublicKey": "f8da565366f925b2f3024b4d7b8588823c36495b7be12bc0f4776b6a7d69e0a1",
+      "dhPrivateKey": "cebbd2e74e8e0f33d95fd57e3fcb6728bd524b5ee36113033ef32458",
+      "elgamalPrivateKey": {
+        "p": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f",
+        "g": "2",
+        "x": "c6970bb61b8e1cac6ed7389c8a81ffcddcd2808a982cf844fae887ec"
+      }
+    },
+    "hq_admin": {
+      "userId": "hq_admin",
+      "passwordHash": "9609771082798348c19de4df948268fd:fc3cdab67d5aec23439cc79198fe001bc607d8de01268b296699892a012650a4654e06bbb1fe12d4c4e3741642a2c9c450dabd13ff1d06a6fbb0a738100dfe47",
+      "branchId": "HQ",
+      "role": "admin",
+      "elgamalPublicKey": {
+        "p": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f",
+        "g": "2",
+        "y": "47cc54c9d30e6e217922539512b0caf8cab3b33065b1191c71c6e53ccc4e21b"
+      },
+      "failedAttempts": 0,
+      "lockedUntil": 0,
+      "createdAt": 1795781658964,
+      "dhPublicKey": "2de5dc1eae790f863196e18b216ad0b53df002390d94b3fd0b33d055f5ff2994",
+      "dhPrivateKey": "96e66ebd3597291922d4819111e64b020799330432d3eda4e909279e",
+      "elgamalPrivateKey": {
+        "p": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f",
+        "g": "2",
+        "x": "802dd85c0650652941d2759c418b50c3c85bb3f63ae5c149f42d0c88"
+      }
+    }
+  },
+  "sessions": {
+    "81ce719e40e6ebb2f813768ae13708c86104af69f82801d42b80f1bdfb9a2584": {
+      "token": "81ce719e40e6ebb2f813768ae13708c86104af69f82801d42b80f1bdfb9a2584",
+      "userId": "branch_a_officer",
+      "branchId": "BRANCH_A",
+      "role": "officer",
+      "createdAt": 1795789278086,
+      "lastActiveAt": 1795789278186,
+      "expiresAt": 1795818078086
+    },
+    "6e9acd6bb85df1ce955f82670b1e1f2e82b686b2c6b7900fc09228afd1701f50": {
+      "token": "6e9acd6bb85df1ce955f82670b1e1f2e82b686b2c6b7900fc09228afd1701f50",
+      "userId": "branch_a_officer",
+      "branchId": "BRANCH_A",
+      "role": "officer",
+      "createdAt": 1795789280395,
+      "lastActiveAt": 1795789280503,
+      "expiresAt": 1795818080395
+    },
+    "9a49c2c21bad4451901036381ebd1b89dc88552f506eeb9cdf020f1b6f2d5e58": {
+      "token": "9a49c2c21bad4451901036381ebd1b89dc88552f506eeb9cdf020f1b6f2d5e58",
+      "userId": "branch_a_officer",
+      "branchId": "BRANCH_A",
+      "role": "officer",
+      "createdAt": 1795789281073,
+      "lastActiveAt": 1795789281166,
+      "expiresAt": 1795818081073
+    },
+    "ba53a58d4617651bf835b768a77c833afc0096d70fe153d26bb483aa7ed280e8": {
+      "token": "ba53a58d4617651bf835b768a77c833afc0096d70fe153d26bb483aa7ed280e8",
+      "userId": "branch_a_officer",
+      "branchId": "BRANCH_A",
+      "role": "officer",
+      "createdAt": 1795789281708,
+      "lastActiveAt": 1795789282898,
+      "expiresAt": 1795818081708
+    }
+  },
+  "conversations": {
+    "branch_a_officer::branch_b_manager": {
+      "id": "branch_a_officer::branch_b_manager",
+      "participants": [
+        "branch_a_officer",
+        "branch_b_manager"
+      ],
+      "dhKeys": {
+        "branch_a_officer": "e3f8c14c3d38bda28c958b76723319a70df9e09eee02031bd5bbaf18f563a09b"
+      },
+      "createdAt": 1795781662903
+    },
+    "branch_a_officer::hq_admin": {
+      "id": "branch_a_officer::hq_admin",
+      "participants": [
+        "branch_a_officer",
+        "hq_admin"
+      ],
+      "dhKeys": {
+        "branch_a_officer": "a5fb373c9394b8fffdee0aec6e2f840c60578af6f75dbe365662d6a116310ca0"
+      },
+      "createdAt": 1795781662913
+    }
+  },
+  "messages": [
+    {
+      "id": "MSG-1795789944184-8ac7ad9a",
+      "senderId": "branch_a_officer",
+      "recipientId": "branch_b_manager",
+      "senderBranch": "BRANCH_A",
+      "recipientBranch": "BRANCH_B",
+      "msgType": "CHAT",
+      "timestamp": 1795789944184,
+      "nonce": "8ac7ad9adf41be06d057bba0",
+      "seq": 1,
+      "ivHex": "1e1a82c4de21fdda3a9a3f66e213383c",
+      "ciphertextHex": "0a79e8fccac929c1aab96cccee0aea55",
+      "macHex": "9f5fa9d0553d6c45bf19817196ba3f94",
+      "signature": {
+        "r": "a3c8a37e1d77e748f6492472909b439cdb05cd7affc43725de0c35a902796304",
+        "s": "8c5354000d67682d1cdb790b82350eca259c65e7c5511b80bcd6f1a6f912e4ed"
+      },
+      "conversationId": "branch_a_officer::branch_b_manager"
+    },
+    {
+      "id": "MSG-1795789972737-1c7d2b37",
+      "senderId": "branch_a_officer",
+      "recipientId": "branch_b_manager",
+      "senderBranch": "BRANCH_A",
+      "recipientBranch": "BRANCH_B",
+      "msgType": "DATA_REQUEST",
+      "timestamp": 1795789972737,
+      "nonce": "1c7d2b37ae302bc53d43cd35",
+      "seq": 2,
+      "ivHex": "fde5e982fbd7066c3c1191f2c1cc3ee9",
+      "ciphertextHex": "e88e6802952baea3e5a9c596e1a4a63809d6c96be29aa986418dcbacc6b69244b07f1ba45dfd24049181b0da5d8847c1",
+      "macHex": "27eeac68386765ca808de4c91b382c8f",
+      "signature": {
+        "r": "70bc907af6eaa9bd28eebe07d1782714b2f455ba71f6efc00da604a7e1525e56",
+        "s": "30c2086ebcacd6796e6aaf33c8cb96e034e9332d6006b297f0b54102ace00198"
+      },
+      "conversationId": "branch_a_officer::branch_b_manager"
+    },
+    {
+      "id": "MSG-1795789977531-e9433aee",
+      "senderId": "branch_a_officer",
+      "recipientId": "branch_b_manager",
+      "senderBranch": "BRANCH_A",
+      "recipientBranch": "BRANCH_B",
+      "msgType": "TRANSFER_REQUEST",
+      "timestamp": 1795789977531,
+      "nonce": "e9433aee2d1f4e7fd73d2a19",
+      "seq": 3,
+      "ivHex": "7e9db98be78316d0f3177033e0770480",
+      "ciphertextHex": "4d2d52c59a75a7c7e5bb1acae87dffe2174a5292733193ef021f80ed9a8c10e283a85f315b813dcee16bed12b930b08eac24f6384b3c9150b890cd164a29d9e76fd9ec5cc48d94694321d97af2a47fbaee9814096ebfa048a5de5197dff1161b",
+      "macHex": "f1873d29740ea1e2d30efdd1b5184f87",
+      "signature": {
+        "r": "aa70368bd806508da48a047800d12347594c3627627320afa00673af33609580",
+        "s": "9d3226d2df8f02b1ad638bab406911454a0d8ddcd6057346343c393fb48d7050"
+      },
+      "conversationId": "branch_a_officer::branch_b_manager"
+    },
+    {
+      "id": "MSG-1795790098914-299ca387",
+      "senderId": "branch_b_manager",
+      "recipientId": "branch_a_officer",
+      "senderBranch": "BRANCH_B",
+      "recipientBranch": "BRANCH_A",
+      "msgType": "TRANSFER_RESPONSE",
+      "timestamp": 1795790098914,
+      "nonce": "299ca387a912c144c3adf229",
+      "seq": 1,
+      "ivHex": "0556061570629d7fe4cf04b00c6fe113",
+      "ciphertextHex": "ba875357099fb007e0198012a880753a9fab07642f4c64de46d69720f97f642c6462e1c37682171cd9e32602e7dc75e092e903353e59ba14b58e571b2c875a6fc06b9753eab21a5ce33631f0666395f44e467210eaa7b013fff68dc2e061948054e02ed0559f132b053f78e4eedff904466216582eefb9cae8d501ec21833c3c019e076ea44650e9ac9e1c8b02a317f4f09de393d63ca49f65da202c58bd3cae",
+      "macHex": "f0627bfe5ffff5e641dc3c78113866c1",
+      "signature": {
+        "r": "d3c788235dc5e61d7fd3f030bb1c666cae892ec3ef58a26db7c8d2717a763614",
+        "s": "9bc60cb07b327c17d70eb6d5363781d24cbe68c9ee09d66cf7b57c78d6e95119"
+      },
+      "conversationId": "branch_a_officer::branch_b_manager"
+    },
+    {
+      "id": "MSG-1795790103593-1f1b1723",
+      "senderId": "branch_b_manager",
+      "recipientId": "branch_a_officer",
+      "senderBranch": "BRANCH_B",
+      "recipientBranch": "BRANCH_A",
+      "msgType": "DATA_RESPONSE",
+      "timestamp": 1795790103593,
+      "nonce": "1f1b172338b83d1518cf5d72",
+      "seq": 2,
+      "ivHex": "6cade49a46920b70b84adae85edce3df",
+      "ciphertextHex": "590530e20de4647e4ec74544dba81eb2577ad11b5908b5e51f8240636e4ee69215242f5321d24f71866fa54f37e4098d6a886d7510d2f0d72a888aae0bd2e7c0bc9b9e674c78ebceeaa97508105b06e13509dac25b16f07d9cdd23a28e185401672f1743c45079e3ed2ea69d97183f67cb4416d36fe9b62d30dd10924d432356dc25ec5d3b941a49956edbe11e42eee3714eab19b1938c01809568a03fc1ab12",
+      "macHex": "dd0d3061a420b6810d75087b04e9129b",
+      "signature": {
+        "r": "1b5fa70f5e74de027fa9397a64d5dfb4b46297212deabf765cee703d4fd8ada1",
+        "s": "20941545215d270c38f6eca132966afc0428edc9304aa4082368fe974afec47e"
+      },
+      "conversationId": "branch_a_officer::branch_b_manager"
+    },
+    {
+      "id": "MSG-1795790146565-729dc238",
+      "senderId": "branch_a_officer",
+      "recipientId": "branch_b_manager",
+      "senderBranch": "BRANCH_A",
+      "recipientBranch": "BRANCH_B",
+      "msgType": "CHAT",
+      "timestamp": 1795790146565,
+      "nonce": "729dc238969066de55a0eac0",
+      "seq": 4,
+      "ivHex": "20f8978d35bbdd5470bc88cbfd2c4737",
+      "ciphertextHex": "7a7c01b4f3fc3f7a3d95d0a07d3e51ce",
+      "macHex": "4e1c779d4db7a3f8d9c14c4fb25edeb4",
+      "signature": {
+        "r": "5d1ca5350e40adf8586af66af4ed7fa62600e1f005bd26823618eb5b32f8bc59",
+        "s": "300895e76c5cc275012d23b1659745aabef400fe4312062ec33d5c0bbd5581f2"
+      },
+      "conversationId": "branch_a_officer::branch_b_manager"
+    }
+  ],
+  "accounts": {
+    "ACC-1001": {
+      "accountId": "ACC-1001",
+      "branchId": "BRANCH_B",
+      "holder": "Aarav Mehta",
+      "balance": 485000,
+      "currency": "INR",
+      "kycStatus": "VERIFIED_TIER_1",
+      "transactions": [
+        {
+          "id": "TXN-901",
+          "date": "2026-11-20",
+          "type": "CREDIT",
+          "amount": 125000,
+          "note": "RTGS Settlement"
+        },
+        {
+          "id": "TXN-902",
+          "date": "2026-11-24",
+          "type": "DEBIT",
+          "amount": 40000,
+          "note": "Vendor Payout"
+        }
+      ]
+    },
+    "ACC-2002": {
+      "accountId": "ACC-2002",
+      "branchId": "BRANCH_A",
+      "holder": "Priya Nair",
+      "balance": 920000,
+      "currency": "INR",
+      "kycStatus": "VERIFIED_TIER_1",
+      "transactions": [
+        {
+          "id": "TXN-811",
+          "date": "2026-11-18",
+          "type": "CREDIT",
+          "amount": 300000,
+          "note": "Treasury Inflow"
+        }
+      ]
+    }
+  }
+}
